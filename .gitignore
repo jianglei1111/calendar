@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local event attachments
+event/images/
+event/videos/
+
+# Course reports may contain personal information
+*.doc
+*.docx
+*.docm
+
+# Build output
+build/
+dist/
+*.spec
